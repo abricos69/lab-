@@ -1,0 +1,12 @@
+{
+  "name": "labpp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Тренажер з C++ за лабораторними роботами курсу «Основи мови програмування С++» (КНУ)",
+  "scripts": {
+    "build": "node tools/build.js",
+    "check": "node tools/check-remote.js",
+    "start": "python -m http.server 5173",
+    "check-debug": "node tools/check-debug.js"
+  }
+}
